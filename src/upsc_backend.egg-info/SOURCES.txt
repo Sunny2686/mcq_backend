@@ -1,0 +1,6 @@
+README.md
+pyproject.toml
+src/upsc_backend.egg-info/PKG-INFO
+src/upsc_backend.egg-info/SOURCES.txt
+src/upsc_backend.egg-info/dependency_links.txt
+src/upsc_backend.egg-info/top_level.txt

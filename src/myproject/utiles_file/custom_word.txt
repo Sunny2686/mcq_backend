@@ -1,0 +1,74 @@
+# UPSC/Political Science Custom Dictionary
+# Add one word per line (lowercase preferred)
+# Lines starting with # are ignored
+
+# Latin Legal Terms
+constituere
+habeas
+corpus
+quo
+warranto
+mandamus
+certiorari
+prohibition
+
+# Indian Political Terms
+panchayat
+panchayati
+raj
+sabha
+lok
+rajya
+vidhan
+parishad
+samiti
+gram
+zila
+taluk
+tehsil
+
+# Government/Administrative Terms
+upsc
+ncert
+niti
+aayog
+bureaucracy
+federalism
+secularism
+
+# Constitutional Terms
+fundamental
+directive
+sovereignty
+socialist
+secular
+republic
+amendment
+preamble
+
+# Historical Figures
+gandhi
+nehru
+ambedkar
+patel
+Elliot Bulmer,
+
+# Indian Cities
+delhi
+mumbai
+kolkata
+chennai
+bengaluru
+hyderabad
+
+# Other Common Terms
+inter
+alia
+prima
+facie
+suo
+motu
+ultra
+vires
+bona
+fide
